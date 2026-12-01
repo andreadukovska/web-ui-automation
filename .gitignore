@@ -1,0 +1,27 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python and pytest caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated test reports and Playwright artifacts
+reports/
+test-results/
+playwright-report/
+playwright/.cache/
+playwright/.auth/
+
+# Local secrets
+.env
+.env.*
+!.env.example
+secrets/
+
+# macOS metadata
+.DS_Store
+._*
