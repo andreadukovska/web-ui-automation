@@ -1,10 +1,12 @@
-from playwright.sync_api import Page, expect
+from playwright.sync_api import expect
+
+from pages.login_page import LoginPage
 
 
-def test_saucedemo_login_page_loads(page: Page) -> None:
-    page.goto("https://www.saucedemo.com/")
+def test_saucedemo_login_page_loads(login_page: LoginPage) -> None:
+    login_page.open()
 
-    expect(page).to_have_title("Swag Labs")
-    expect(page.get_by_placeholder("Username", exact=True)).to_be_visible()
-    expect(page.get_by_placeholder("Password", exact=True)).to_be_visible()
-    expect(page.get_by_role("button", name="Login", exact=True)).to_be_visible()
+    expect(login_page.page).to_have_title("Swag Labs")
+    expect(login_page.username_field).to_be_visible()
+    expect(login_page.password_field).to_be_visible()
+    expect(login_page.login_button).to_be_visible()
