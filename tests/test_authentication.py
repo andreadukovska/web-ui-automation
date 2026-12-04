@@ -5,6 +5,8 @@ from config import BASE_URL, DEMO_PASSWORD, STANDARD_USER
 from pages.inventory_page import InventoryPage
 from pages.login_page import LoginPage
 
+pytestmark = pytest.mark.authentication
+
 INVALID_CREDENTIALS = "Epic sadface: Username and password do not match any user in this service"
 USERNAME_REQUIRED = "Epic sadface: Username is required"
 

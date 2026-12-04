@@ -8,6 +8,8 @@ from pages.cart_page import CartPage
 from pages.checkout_overview_page import CheckoutOverviewPage
 from pages.inventory_page import InventoryPage
 
+pytestmark = pytest.mark.checkout
+
 PRODUCTS = ["Sauce Labs Backpack", "Sauce Labs Bike Light"]
 FIRST_NAME = "Alex"
 LAST_NAME = "Example"
@@ -29,6 +31,7 @@ def open_overview(cart: CartPage) -> CheckoutOverviewPage:
     return CheckoutOverviewPage(cart.page)
 
 
+@pytest.mark.e2e
 def test_complete_order(filled_cart: CartPage) -> None:
     overview = open_overview(filled_cart)
     expect(overview.page).to_have_url(f"{BASE_URL}checkout-step-two.html")

@@ -5,6 +5,8 @@ from playwright.sync_api import expect
 
 from pages.inventory_page import InventoryPage
 
+pytestmark = pytest.mark.inventory
+
 BACKPACK = "Sauce Labs Backpack"
 
 

@@ -1,6 +1,9 @@
+import pytest
 from playwright.sync_api import expect
 
 from pages.login_page import LoginPage
+
+pytestmark = pytest.mark.smoke
 
 
 def test_saucedemo_login_page_loads(login_page: LoginPage) -> None:
