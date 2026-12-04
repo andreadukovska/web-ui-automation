@@ -1,12 +1,10 @@
 import pytest
 from playwright.sync_api import expect
 
-from config import BASE_URL
+from config import BASE_URL, DEMO_PASSWORD, STANDARD_USER
 from pages.inventory_page import InventoryPage
 from pages.login_page import LoginPage
 
-STANDARD_USER = "standard_user"
-DEMO_PASSWORD = "secret_sauce"
 INVALID_CREDENTIALS = "Epic sadface: Username and password do not match any user in this service"
 USERNAME_REQUIRED = "Epic sadface: Username is required"
 
