@@ -6,20 +6,20 @@ Build a maintainable browser test framework and practice AI-assisted development
 
 ## Technology stack
 
-Use Python, Playwright with Chromium, pytest, and the pytest-playwright plugin. Use Git for local version control and GitHub Actions for continuous integration.
+The framework uses Python 3.14, Playwright-managed Chromium, pytest, pytest-playwright, and pytest-html. Git provides version control. GitHub Actions is deferred.
 
 ## Application under test and scope
 
-Automate the main shopper journeys in [SauceDemo](https://www.saucedemo.com/), starting with a browser smoke test and progressing through authentication, inventory, cart, and checkout. Add reporting and CI as the suite matures.
+The framework tests [SauceDemo](https://www.saucedemo.com/) with 25 cases covering smoke, authentication, inventory, cart, and checkout, including a complete purchase. Page objects and reusable fixtures support isolated browser tests. Local runs generate self-contained HTML and JUnit XML reports and retain screenshots and traces on failure. See [README.md](README.md) for setup, coverage, and known limitations.
 
 ## Milestone roadmap
 
-1. Planning and environment setup.
-2. First browser smoke test.
-3. Framework foundation.
-4. Authentication tests.
-5. Inventory and cart tests.
-6. Checkout tests.
-7. Reliability and reporting.
-8. GitHub Actions.
-9. Final review and documentation.
+1. Planning and environment setup — complete.
+2. First browser smoke test — complete.
+3. Framework foundation — complete.
+4. Authentication tests — complete.
+5. Inventory and cart tests — complete.
+6. Checkout tests — complete.
+7. Reliability and reporting — complete.
+8. GitHub Actions — intentionally deferred.
+9. Final review and documentation — complete.
